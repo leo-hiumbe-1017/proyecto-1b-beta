@@ -87,7 +87,19 @@
     </section>
 
     <section id="resultados">
-      <!-- SECCION T12: ANALISIS DE RESULTADOS Y CONCLUSION -->
+      <h2>Análisis de Resultados y Conclusión</h2>
+      <h3>Análisis de las pruebas</h3>
+      <p>Se ejecutaron 20 casos de prueba manuales (10 para el Módulo Geométrico-Vectorial y 10 para el Módulo Lógico-Financiero), logrando un <strong>100% de coincidencia</strong> entre los cálculos realizados a mano (y validados gráficamente en Desmos) y las salidas en consola.</p>
+      <ul>
+        <li><strong>Aportes comprobados:</strong> La automatización eliminó errores aritméticos con coordenadas negativas, decimales largos y montos de gran magnitud, además de validar en tiempo real entradas fuera de rango (<code>0</code> o <code>1</code>) en el módulo lógico.</li>
+        <li><strong>Dificultades y limitaciones:</strong> El programa geométrico opera únicamente en dos dimensiones y depende de que el usuario ingrese valores numéricos con el formato <code>x,y</code>. El módulo financiero contempla solo las tres tasas vigentes definidas (0%, 8% y 16%).</li>
+      </ul>
+      <h3>Conclusión</h3>
+      <p>Se cumplió el objetivo de automatizar ambos procesos integrando Cálculo Diferencial, Matemáticas Discretas, Fundamentos de Programación, Taller de Ética y Fundamentos de Investigación bajo la Metodología de las 6 D's. Para versiones futuras se recomienda incorporar captura segura de excepciones (<code>try-catch</code>), soporte para vectores en 3D y una interfaz gráfica.</p>
+      <p><strong>Evidencias técnicas:</strong>
+        <a href="https://github.com/leo-hiumbe-1017/proyecto-1b-beta/blob/main/problemas/problema-1/pruebas/casos-prueba.md" target="_blank">Casos de prueba Problema 1</a> |
+        <a href="https://github.com/leo-hiumbe-1017/proyecto-1b-beta/blob/main/problemas/problema-2/pruebas/casos-prueba.md" target="_blank">Casos de prueba Problema 2</a>
+      </p>
     </section>
   </main>
 
