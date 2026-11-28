@@ -7,104 +7,159 @@
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <header>
-    <h1>Programa de Cálculo Geométrico-Vectorial y Evaluador de Impuestos</h1>
-    <p>Proyecto Integrador de Primer Semestre — Ingeniería en TIC (ITSOEH, Grupo 1 "B")</p>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <span class="nav-brand"><span class="dot"></span> ITSOEH &bull; TIC 1&deg;B</span>
+      <div class="nav-links">
+        <a href="#planteamiento">Planteamiento</a>
+        <a href="#metodologia">Metodolog&iacute;a</a>
+        <a href="#integrantes">Integrantes</a>
+        <a href="#resultados">Resultados</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">Proyecto Integrador &bull; Primer Semestre &bull; Java</span>
+      <h1>Programa de C&aacute;lculo <span class="gradient-text">Geom&eacute;trico-Vectorial</span> y Evaluador de Impuestos</h1>
+      <p class="hero-subtitle">Automatizaci&oacute;n de c&aacute;lculos vectoriales en el plano cartesiano y determinaci&oacute;n l&oacute;gica de tasas impositivas educativas bajo la Metodolog&iacute;a de las 6 D's.</p>
+      <div class="hero-chips">
+        <span class="chip chip-cyan">C&aacute;lculo Diferencial</span>
+        <span class="chip chip-violet">Matem&aacute;ticas Discretas</span>
+        <span class="chip chip-emerald">Java &amp; ISO 5807</span>
+        <span class="chip chip-amber">Git &amp; GitHub</span>
+      </div>
+    </div>
   </header>
 
   <main>
-    <section id="planteamiento">
-      <h2>Objetivo y Problemática</h2>
-      <h3>Objetivo general</h3>
-      <p>Automatizar mediante dos programas en Java el cálculo de incrementos y magnitud de vectores entre dos puntos en el plano cartesiano, así como la evaluación de tasas impositivas por subsidio educativo mediante lógica proposicional, reduciendo errores humanos y tiempos de respuesta.</p>
-      <h3>Problemática</h3>
-      <p>Resolver de forma manual y repetitiva cálculos de geometría vectorial con números negativos o decimales, y determinar tasas de impuestos (0%, 8% o 16%) según múltiples condiciones de acreditación estudiantil y catálogo educativo, genera errores frecuentes y retrasa la atención en entornos escolares y comerciales.</p>
+    <section id="planteamiento" class="card">
+      <div class="section-header">
+        <span class="section-tag tag-cyan">01 / Planteamiento</span>
+        <h2>Objetivo y Problem&aacute;tica</h2>
+      </div>
+      <div class="grid-2">
+        <article class="subcard accent-cyan">
+          <h3>Objetivo general</h3>
+          <p>Automatizar mediante dos programas en lenguaje Java el c&aacute;lculo de incrementos y magnitud de vectores entre dos puntos en el plano cartesiano, as&iacute; como la evaluaci&oacute;n de tasas impositivas por subsidio educativo mediante l&oacute;gica proposicional, reduciendo errores humanos y tiempos de respuesta.</p>
+        </article>
+        <article class="subcard accent-violet">
+          <h3>Problem&aacute;tica</h3>
+          <p>Realizar de forma manual y repetitiva c&aacute;lculos de geometr&iacute;a vectorial con n&uacute;meros negativos o decimales extensos, y asignar tasas de impuestos (0%, 8% o 16%) combinando condiciones de acreditaci&oacute;n estudiantil y cat&aacute;logo educativo, ocasiona errores frecuentes y retrasa la atenci&oacute;n en entornos escolares y comerciales.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="metodologia">
-      <h2>Metodología de Trabajo</h2>
-      <p>El proyecto se desarrolló aplicando la <strong>Metodología de las 6 D's</strong> e integrando un flujo colaborativo en Git y GitHub basado en ramas independientes y Pull Requests revisados por pares:</p>
-      <ol>
-        <li><strong>Descripción del Problema:</strong> Identificación de la necesidad de automatizar cálculos geométrico-vectoriales y la evaluación lógica de impuestos.</li>
-        <li><strong>Definición de la Solución:</strong> División en dos programas Java independientes (<code>Problema1.java</code> y <code>Problema2.java</code>) con entradas, procesos y salidas explícitas.</li>
-        <li><strong>Diseño de la Solución:</strong> Elaboración de diagramas de flujo bajo la norma ISO 5807:1985, contemplando validaciones de división entre cero y entradas binarias (0 o 1).</li>
-        <li><strong>Desarrollo de la Solución:</strong> Codificación en Java aplicando fórmulas de Cálculo Diferencial y tablas de verdad de Matemáticas Discretas.</li>
-        <li><strong>Depuración y Pruebas:</strong> Ejecución de 10 casos manuales por problema comparando el cálculo previo a mano contra la salida real del programa.</li>
-        <li><strong>Documentación y Colaboración:</strong> Integración en el repositorio mediante ramas por tarea (<code>T01</code> a <code>T16</code>), revisión cruzada en Pull Requests y publicación en GitHub Pages.</li>
+    <section id="metodologia" class="card">
+      <div class="section-header">
+        <span class="section-tag tag-violet">02 / Proceso</span>
+        <h2>Metodolog&iacute;a de las 6 D's y Flujo Colaborativo</h2>
+      </div>
+      <p class="lead">El proyecto integr&oacute; las asignaturas del semestre en un flujo ordenado por etapas, gestionado en GitHub con ramas independientes y Pull Requests revisados:</p>
+      <ol class="pasos-6d">
+        <li class="d1"><strong>Descripci&oacute;n del Problema</strong><span>Identificaci&oacute;n de la necesidad de automatizar c&aacute;lculos geom&eacute;trico-vectoriales y evaluaci&oacute;n l&oacute;gica de impuestos.</span></li>
+        <li class="d2"><strong>Definici&oacute;n de la Soluci&oacute;n</strong><span>Divisi&oacute;n en dos programas Java independientes (<code>Problema1.java</code> y <code>Problema2.java</code>) con entradas y salidas claras.</span></li>
+        <li class="d3"><strong>Dise&ntilde;o de la Soluci&oacute;n</strong><span>Diagramas de flujo bajo la norma ISO 5807:1985 con validaci&oacute;n de divisi&oacute;n entre cero y entradas binarias (0 o 1).</span></li>
+        <li class="d4"><strong>Desarrollo de la Soluci&oacute;n</strong><span>Codificaci&oacute;n en Java aplicando distancia euclidiana y tablas de verdad proposicionales.</span></li>
+        <li class="d5"><strong>Depuraci&oacute;n y Pruebas</strong><span>Ejecuci&oacute;n de 20 casos manuales (10 por problema) comparando c&aacute;lculo previo y verificaci&oacute;n en Desmos contra consola.</span></li>
+        <li class="d6"><strong>Documentaci&oacute;n y Entrega</strong><span>Control de versiones por tareas (<code>T01</code> a <code>T16</code>), revisi&oacute;n por pares y publicaci&oacute;n en GitHub Pages.</span></li>
       </ol>
     </section>
 
-    <section id="integrantes">
-      <h2>Integrantes del Equipo</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Fotografía</th>
-            <th>Nombre completo</th>
-            <th>Matrícula</th>
-            <th>Correo institucional</th>
-            <th>Página personal</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><img src="img/integrantes/hendrick-gutierrez.jpg" alt="Hendrick Owen Gutiérrez Hernández" width="70"></td>
-            <td>Gutiérrez Hernández Hendrick Owen</td>
-            <td>260110862</td>
-            <td>260110862@itsoeh.edu.mx</td>
-            <td><a href="https://260110862-owen.github.io/" target="_blank">GitHub Pages</a></td>
-          </tr>
-          <tr>
-            <td><img src="img/integrantes/uzziel-cornejo.jpg" alt="Uzziel Martín Cornejo Porras" width="70"></td>
-            <td>Cornejo Porras Uzziel Martín</td>
-            <td>260110802</td>
-            <td>260110802@itsoeh.edu.mx</td>
-            <td><a href="https://USUARIO_UZZIEL.github.io/" target="_blank">GitHub Pages</a></td>
-          </tr>
-          <tr>
-            <td><img src="img/integrantes/hanitzy-avecias.jpg" alt="Hanitzy Avecias Jiménez" width="70"></td>
-            <td>Avecias Jiménez Hanitzy</td>
-            <td>260110042</td>
-            <td>260110042@itsoeh.edu.mx</td>
-            <td><a href="https://260110042-hani.github.io/" target="_blank">GitHub Pages</a></td>
-          </tr>
-          <tr>
-            <td><img src="img/integrantes/leonardo-galvez.jpg" alt="Leonardo Gálvez Ortiz" width="70"></td>
-            <td>Gálvez Ortiz Leonardo</td>
-            <td>260110349</td>
-            <td>260110349@itsoeh.edu.mx</td>
-            <td><a href="https://leo-hiumbe-1017.github.io/" target="_blank">GitHub Pages</a></td>
-          </tr>
-          <tr>
-            <td><img src="img/integrantes/saul-lopez.jpg" alt="Saúl López Hernández" width="70"></td>
-            <td>López Hernández Saúl</td>
-            <td>260110810</td>
-            <td>260110810@itsoeh.edu.mx</td>
-            <td><a href="https://USUARIO_SAUL.github.io/" target="_blank">GitHub Pages</a></td>
-          </tr>
-        </tbody>
-      </table>
+    <section id="integrantes" class="card">
+      <div class="section-header">
+        <span class="section-tag tag-emerald">03 / Equipo 1 "B"</span>
+        <h2>Integrantes del Proyecto</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Fotograf&iacute;a</th>
+              <th>Nombre completo</th>
+              <th>Matr&iacute;cula</th>
+              <th>Correo institucional</th>
+              <th>P&aacute;gina personal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><img class="avatar" src="img/integrantes/hendrick-gutierrez.jpg" alt="Hendrick Owen Guti&eacute;rrez Hern&aacute;ndez"></td>
+              <td><strong>Guti&eacute;rrez Hern&aacute;ndez Hendrick Owen</strong></td>
+              <td><span class="pill-id">260110862</span></td>
+              <td><a class="mail-link" href="mailto:260110862@itsoeh.edu.mx">260110862@itsoeh.edu.mx</a></td>
+              <td><a class="btn-page" href="https://260110862-owen.github.io/" target="_blank">Ver p&aacute;gina</a></td>
+            </tr>
+            <tr>
+              <td><img class="avatar" src="img/integrantes/uzziel-cornejo.jpg" alt="Uzziel Mart&iacute;n Cornejo Porras"></td>
+              <td><strong>Cornejo Porras Uzziel Mart&iacute;n</strong></td>
+              <td><span class="pill-id">260110802</span></td>
+              <td><a class="mail-link" href="mailto:260110802@itsoeh.edu.mx">260110802@itsoeh.edu.mx</a></td>
+              <td><a class="btn-page" href="https://USUARIO_UZZIEL.github.io/" target="_blank">Ver p&aacute;gina</a></td>
+            </tr>
+            <tr>
+              <td><img class="avatar" src="img/integrantes/hanitzy-avecias.jpg" alt="Hanitzy Avecias Jim&eacute;nez"></td>
+              <td><strong>Avecias Jim&eacute;nez Hanitzy</strong></td>
+              <td><span class="pill-id">260110042</span></td>
+              <td><a class="mail-link" href="mailto:260110042@itsoeh.edu.mx">260110042@itsoeh.edu.mx</a></td>
+              <td><a class="btn-page" href="https://260110042-hani.github.io/" target="_blank">Ver p&aacute;gina</a></td>
+            </tr>
+            <tr>
+              <td><img class="avatar" src="img/integrantes/leonardo-galvez.jpg" alt="Leonardo G&aacute;lvez Ortiz"></td>
+              <td><strong>G&aacute;lvez Ortiz Leonardo</strong></td>
+              <td><span class="pill-id">260110349</span></td>
+              <td><a class="mail-link" href="mailto:260110349@itsoeh.edu.mx">260110349@itsoeh.edu.mx</a></td>
+              <td><a class="btn-page" href="https://leo-hiumbe-1017.github.io/" target="_blank">Ver p&aacute;gina</a></td>
+            </tr>
+            <tr>
+              <td><img class="avatar" src="img/integrantes/saul-lopez.jpg" alt="Sa&uacute;l L&oacute;pez Hern&aacute;ndez"></td>
+              <td><strong>L&oacute;pez Hern&aacute;ndez Sa&uacute;l</strong></td>
+              <td><span class="pill-id">260110810</span></td>
+              <td><a class="mail-link" href="mailto:260110810@itsoeh.edu.mx">260110810@itsoeh.edu.mx</a></td>
+              <td><a class="btn-page" href="https://USUARIO_SAUL.github.io/" target="_blank">Ver p&aacute;gina</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
-    <section id="resultados">
-      <h2>Análisis de Resultados y Conclusión</h2>
-      <h3>Análisis de las pruebas</h3>
-      <p>Se ejecutaron 20 casos de prueba manuales (10 para el Módulo Geométrico-Vectorial y 10 para el Módulo Lógico-Financiero), logrando un <strong>100% de coincidencia</strong> entre los cálculos realizados a mano (y validados gráficamente en Desmos) y las salidas en consola.</p>
-      <ul>
-        <li><strong>Aportes comprobados:</strong> La automatización eliminó errores aritméticos con coordenadas negativas, decimales largos y montos de gran magnitud, además de validar en tiempo real entradas fuera de rango (<code>0</code> o <code>1</code>) en el módulo lógico.</li>
-        <li><strong>Dificultades y limitaciones:</strong> El programa geométrico opera únicamente en dos dimensiones y depende de que el usuario ingrese valores numéricos con el formato <code>x,y</code>. El módulo financiero contempla solo las tres tasas vigentes definidas (0%, 8% y 16%).</li>
-      </ul>
-      <h3>Conclusión</h3>
-      <p>Se cumplió el objetivo de automatizar ambos procesos integrando Cálculo Diferencial, Matemáticas Discretas, Fundamentos de Programación, Taller de Ética y Fundamentos de Investigación bajo la Metodología de las 6 D's. Para versiones futuras se recomienda incorporar captura segura de excepciones (<code>try-catch</code>), soporte para vectores en 3D y una interfaz gráfica.</p>
-      <p><strong>Evidencias técnicas:</strong>
-        <a href="https://github.com/leo-hiumbe-1017/proyecto-1b-beta/blob/main/problemas/problema-1/pruebas/casos-prueba.md" target="_blank">Casos de prueba Problema 1</a> |
-        <a href="https://github.com/leo-hiumbe-1017/proyecto-1b-beta/blob/main/problemas/problema-2/pruebas/casos-prueba.md" target="_blank">Casos de prueba Problema 2</a>
-      </p>
+    <section id="resultados" class="card">
+      <div class="section-header">
+        <span class="section-tag tag-amber">04 / Validaci&oacute;n y Cierre</span>
+        <h2>An&aacute;lisis de Resultados y Conclusi&oacute;n</h2>
+      </div>
+      <div class="kpi-strip">
+        <div class="kpi kpi-cyan"><strong>20 / 20</strong><span>Casos verificados</span></div>
+        <div class="kpi kpi-emerald"><strong>100%</strong><span>Coincidencia real</span></div>
+        <div class="kpi kpi-violet"><strong>2</strong><span>Programas Java</span></div>
+        <div class="kpi kpi-amber"><strong>6 D's</strong><span>Metodolog&iacute;a aplicada</span></div>
+      </div>
+      <div class="grid-2">
+        <article class="subcard accent-emerald">
+          <h3>Hallazgos comprobados</h3>
+          <p>Los 10 casos del M&oacute;dulo Geom&eacute;trico-Vectorial (validados tambi&eacute;n en Desmos) y los 10 casos del M&oacute;dulo L&oacute;gico-Financiero coincidieron exactamente a 2 decimales con el c&aacute;lculo manual. La automatizaci&oacute;n elimin&oacute; errores con negativos, decimales extensos y cifras grandes, validando entradas binarias (<code>0</code> o <code>1</code>) en tiempo real.</p>
+        </article>
+        <article class="subcard accent-amber">
+          <h3>Dificultades y limitaciones</h3>
+          <p>El m&oacute;dulo geom&eacute;trico opera &uacute;nicamente en 2D y requiere formato num&eacute;rico <code>x,y</code> (ingresar letras genera excepci&oacute;n). El m&oacute;dulo financiero contempla solo las tres tasas definidas (0%, 8% y 16%). Como mejora futura se propone a&ntilde;adir bloques <code>try-catch</code>, vectores 3D e interfaz gr&aacute;fica.</p>
+        </article>
+      </div>
+      <div class="conclusion-box">
+        <h3>Conclusi&oacute;n</h3>
+        <p>Se cumpli&oacute; el objetivo de automatizar ambos procesos integrando las materias del primer semestre bajo la Metodolog&iacute;a de las 6 D's y pr&aacute;cticas reales de control de versiones con Git y GitHub, demostrando que las TIC transforman tareas manuales repetitivas en procesos r&aacute;pidos y confiables.</p>
+      </div>
+      <div class="actions-bar">
+        <a class="btn-primary" href="https://github.com/leo-hiumbe-1017/proyecto-1b-beta/blob/main/problemas/problema-1/pruebas/casos-prueba.md" target="_blank">Ver 10 Pruebas &mdash; Problema 1</a>
+        <a class="btn-violet" href="https://github.com/leo-hiumbe-1017/proyecto-1b-beta/blob/main/problemas/problema-2/pruebas/casos-prueba.md" target="_blank">Ver 10 Pruebas &mdash; Problema 2</a>
+        <a class="btn-outline" href="https://github.com/leo-hiumbe-1017/proyecto-1b-beta" target="_blank">Ir al Repositorio en GitHub</a>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>ITSOEH — Ingeniería en Tecnologías de la Información y Comunicaciones — Grupo 1 "B" (2026)</p>
+    <p><strong>Instituto Tecnol&oacute;gico Superior del Occidente del Estado de Hidalgo (ITSOEH)</strong></p>
+    <p>Ingenier&iacute;a en Tecnolog&iacute;as de la Informaci&oacute;n y Comunicaciones &mdash; Grupo 1 "B" &mdash; Periodo Agosto&ndash;Diciembre 2026</p>
   </footer>
 </body>
 </html>
